@@ -1,0 +1,15 @@
+
+
+1. Ante la falta de visibilidad sobre la información al cierre del ciclo de colaboración, desarrollé un reporte en Power BI distribuido en formato PDF. Esta solución permitió a los gerentes realizar consultas anticipadas, optimizando la dinámica de la reunion. OK
+
+2. ¿No tienes una herramienta de pronóstico? No hay problema. Desarrollé una con Python y PyCaret. ¿Ya utilizas una? Conversemos sobre SAP IBP, Blue Yonder o cualquier otra plataforma de planificación. OK
+
+3. bolsas nivel de servicio
+
+4. optimización condorcocha materiales cíclicos. OK
+
+5. no power bi premium license? lets use power automate and office scripts. OK
+
+6. optimización de plan de producción. gurobi power automate Microsoft teams.OK
+
+
