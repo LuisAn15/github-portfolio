@@ -1,248 +1,337 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Luis Angel | Supply Chain & AI Engineer</title>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="Portafolio de Luis Angel: proyectos de supply chain, analítica, automatización y optimización."
+    >
+    <meta name="theme-color" content="#060a12">
+    <title>Luis Angel | Supply Chain & Analytics</title>
     <link rel="stylesheet" href="style.css">
-
-    <script defer src="script.js"></script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
 </head>
-
 <body>
-
-<header>
-
-<div class="logo">
-
-Luis Angel
-
-</div>
-
-<nav>
-
-<a href="#about">About</a>
-<a href="#projects">Projects</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-
-</nav>
-
-</header>
-
-<section class="hero">
-
-<div class="hero-text">
-
-<h1>
-Supply Chain Engineer
-<span>AI • Optimization • Forecasting</span>
-</h1>
-
-<p>
-
-I build optimization models, forecasting systems, simulations, and AI solutions to improve supply chain decisions.
-
-</p>
-
-<a href="#projects" class="btn">
-
-View Projects
-
-</a>
-
-</div>
-
-<div class="hero-image">
-
-<img src="assets/profile.jpg">
-
-</div>
-
-</section>
-
-<section id="about">
-
-<h2>About Me</h2>
-
-<p>
-
-I'm a Supply Chain Engineer passionate about optimization, machine learning, forecasting, and operations research.
-
-During my career I've developed production planning systems, inventory optimization models, AI forecasting pipelines, SAP automation, and simulation models.
-
-</p>
-
-</section>
-
-<section id="projects">
-
-<h2>Featured Projects</h2>
-
-<div class="cards">
-
-<div class="card">
-
-<img src="assets/forecasting.gif">
-
-<h3>Demand Forecasting</h3>
-
-<p>
-
-Foundation Models + Machine Learning
-
-</p>
-
-</div>
-
-<div class="card">
-
-<img src="assets/optimization.gif">
-
-<h3>Inventory Optimization</h3>
-
-<p>
-
-Gurobi Mixed Integer Programming
-
-</p>
-
-</div>
-
-<div class="card">
-
-<img src="assets/simulation.gif">
-
-<h3>Supply Chain Simulation</h3>
-
-<p>
-
-SimPy Digital Twin
-
-</p>
-
-</div>
-
-<div class="card">
-
-<img src="assets/powerbi.gif">
-
-<h3>Power BI Dashboards</h3>
-
-<p>
-
-Executive Analytics
-
-</p>
-
-</div>
-
-<div class="card">
-
-<img src="assets/sap.gif">
-
-<h3>SAP Automation</h3>
-
-<p>
-
-Excel VBA + SAP GUI
-
-</p>
-
-</div>
-
-<div class="card">
-
-<img src="assets/ai.gif">
-
-<h3>AI Projects</h3>
-
-<p>
-
-LLMs • TimesFM • Python
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="skills">
-
-<h2>Skills</h2>
-
-<div class="skills">
-
-<span>Python</span>
-
-<span>SQL</span>
-
-<span>Gurobi</span>
-
-<span>Power BI</span>
-
-<span>Excel VBA</span>
-
-<span>SAP</span>
-
-<span>Pandas</span>
-
-<span>Scikit-Learn</span>
-
-<span>Machine Learning</span>
-
-<span>Foundation Models</span>
-
-<span>Optimization</span>
-
-<span>Simulation</span>
-
-</div>
-
-</section>
-
-<section id="contact">
-
-<h2>Let's Connect</h2>
-
-<p>
-
-LinkedIn
-
-</p>
-
-<p>
-
-GitHub
-
-</p>
-
-<p>
-
-Email
-
-</p>
-
-</section>
-
-<footer>
-
-© 2026 Luis Angel
-
-</footer>
-
+    <main>
+        <section class="section projects-section" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow">Supply Chain · Analytics · Optimization</p>
+                <h1 id="projects-title">Proyectos</h1>
+                <p class="section-intro">
+                    Soluciones aplicadas para convertir datos operativos en decisiones
+                    más rápidas, precisas y escalables.
+                </p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-media project-media--portrait">
+                        <img
+                            src="media/portfolio_resumen_pre_dmd_review.png"
+                            alt="Resumen ejecutivo previo a una reunión de Demand Review"
+                            width="1050"
+                            height="1498"
+                        >
+                    </div>
+                    <div class="project-content">
+                        <p class="project-number">01</p>
+                        <h2>Resumen pre Demand Review</h2>
+                        <p>
+                            Reporte ejecutivo desarrollado en Power BI y distribuido en
+                            PDF para anticipar consultas gerenciales y agilizar la reunión
+                            de revisión de demanda.
+                        </p>
+                        <ul class="tags" aria-label="Tecnologías">
+                            <li>Power BI</li>
+                            <li>Demand Planning</li>
+                            <li>Executive Analytics</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media project-media--landscape">
+                        <img
+                            src="media/portfolio_forecasting_tool.png"
+                            alt="Notebook de Python ejecutando una herramienta de pronóstico"
+                            width="1012"
+                            height="554"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="project-content">
+                        <p class="project-number">02</p>
+                        <h2>Herramienta de pronóstico de demanda</h2>
+                        <p>
+                            Flujo de forecasting creado con Python y PyCaret para generar
+                            proyecciones cuando no existe una plataforma especializada de
+                            planificación.
+                        </p>
+                        <ul class="tags" aria-label="Tecnologías">
+                            <li>Python</li>
+                            <li>PyCaret</li>
+                            <li>Forecasting</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card project-card--featured">
+                    <div class="project-media project-media--duo">
+                        <figure>
+                            <img
+                                src="media/image59.gif"
+                                alt="Simulación animada de producción de embolsados"
+                                width="1600"
+                                height="720"
+                                loading="lazy"
+                            >
+                            <figcaption>Producción simulada</figcaption>
+                        </figure>
+                        <figure>
+                            <img
+                                src="media/image58.gif"
+                                alt="Simulación animada de la evolución del inventario"
+                                width="2160"
+                                height="900"
+                                loading="lazy"
+                            >
+                            <figcaption>Evolución de inventario</figcaption>
+                        </figure>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-number">03 · Proyecto destacado</p>
+                        <h2>Simulación de producción e inventario</h2>
+                        <p>
+                            Modelo visual para explorar escenarios de producción de
+                            embolsados, evolución del inventario, nivel de servicio y
+                            riesgo de quiebre.
+                        </p>
+                        <ul class="tags" aria-label="Tecnologías">
+                            <li>Python</li>
+                            <li>Simulation</li>
+                            <li>Inventory</li>
+                            <li>Service Level</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media project-media--portrait">
+                        <img
+                            src="media/portfolio_reposicion_mat_ciclico.png"
+                            alt="Reporte de optimización de parámetros de reposición de materias primas"
+                            width="1122"
+                            height="1402"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="project-content">
+                        <p class="project-number">04</p>
+                        <h2>Optimización de parámetros de reposición</h2>
+                        <p>
+                            Simulación de consumos no normales y optimización de mínimos,
+                            máximos y frecuencias de reposición para materiales de
+                            comportamiento cíclico.
+                        </p>
+                        <ul class="tags" aria-label="Tecnologías">
+                            <li>Python</li>
+                            <li>Particle Swarm</li>
+                            <li>Inventory Optimization</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media project-media--landscape">
+                        <img
+                            src="media/portfolio_alerta_inventario.png"
+                            alt="Alerta automatizada de inventario enviada por correo"
+                            width="1718"
+                            height="916"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="project-content">
+                        <p class="project-number">05</p>
+                        <h2>Alertas automatizadas de inventario</h2>
+                        <p>
+                            Automatización que prepara y distribuye alertas de cobertura
+                            para materias primas y empaques, sin depender de una licencia
+                            Power BI Premium.
+                        </p>
+                        <ul class="tags" aria-label="Tecnologías">
+                            <li>Power Automate</li>
+                            <li>Office Scripts</li>
+                            <li>Inventory Control</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media project-media--portrait">
+                        <img
+                            src="media/portfolio_workflow_automate_optimizador_produccion.png"
+                            alt="Flujo automatizado para ejecutar un optimizador de producción"
+                            width="1122"
+                            height="1402"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="project-content">
+                        <p class="project-number">06</p>
+                        <h2>Optimización del plan de producción</h2>
+                        <p>
+                            Flujo de planificación que conecta un modelo de optimización
+                            con la captura de datos, la ejecución programada y las
+                            notificaciones al equipo.
+                        </p>
+                        <ul class="tags" aria-label="Tecnologías">
+                            <li>Gurobi</li>
+                            <li>Power Automate</li>
+                            <li>Microsoft Teams</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section credentials-section" aria-labelledby="credentials-title">
+            <div class="section-heading section-heading--centered">
+                <p class="eyebrow">Capabilities & credentials</p>
+                <h2 id="credentials-title">Habilidades y Certificaciones</h2>
+            </div>
+
+            <ul class="skills-list" aria-label="Habilidades principales">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>Gurobi</li>
+                <li>Power BI</li>
+                <li>Excel VBA</li>
+                <li>SAP IBP</li>
+                <li>Inventory Optimization</li>
+                <li>Demand Forecasting</li>
+            </ul>
+
+            <div class="credentials-grid">
+                <article class="credential-card">
+                    <div class="logo-tile logo-tile--light">
+                        <img src="media/logos/google.png" alt="Google" width="128" height="128">
+                    </div>
+                    <div>
+                        <h3>Google Advanced Data Analytics</h3>
+                        <p>Google</p>
+                        <p class="credential-date">Expedición: jul. 2025</p>
+                    </div>
+                </article>
+
+                <article class="credential-card">
+                    <div class="logo-tile logo-tile--melbourne">
+                        <img
+                            src="media/logos/melbourne.png"
+                            alt="University of Melbourne"
+                            width="128"
+                            height="128"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div>
+                        <h3>Discrete Optimization</h3>
+                        <p>University of Melbourne</p>
+                        <p class="credential-date">Expedición: ago. 2025</p>
+                    </div>
+                </article>
+
+                <article class="credential-card">
+                    <div class="logo-tile logo-tile--mit">
+                        <img src="media/logos/mit.png" alt="MIT" width="128" height="128" loading="lazy">
+                    </div>
+                    <div>
+                        <h3>Supply Chain Analytics MITx MicroMasters</h3>
+                        <p>MITx MicroMasters® Programs</p>
+                        <p class="credential-date">Expedición: dic. 2025</p>
+                    </div>
+                </article>
+
+                <article class="credential-card">
+                    <div class="logo-tile logo-tile--datacamp">
+                        <img
+                            src="media/logos/datacamp.png"
+                            alt="DataCamp"
+                            width="128"
+                            height="128"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div>
+                        <h3>Discrete Event Simulation in Python</h3>
+                        <p>DataCamp</p>
+                        <p class="credential-date">Expedición: dic. 2025</p>
+                    </div>
+                </article>
+
+                <article class="credential-card">
+                    <div class="logo-tile logo-tile--light">
+                        <img src="media/logos/udemy.png" alt="Udemy" width="128" height="128" loading="lazy">
+                    </div>
+                    <div>
+                        <h3>Inventory Planning</h3>
+                        <p>Udemy</p>
+                        <p class="credential-date">Expedición: jul. 2025</p>
+                    </div>
+                </article>
+
+                <article class="credential-card">
+                    <div class="logo-tile logo-tile--michigan">
+                        <img
+                            src="media/logos/michigan.png"
+                            alt="University of Michigan"
+                            width="128"
+                            height="128"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div>
+                        <h3>Python for Everybody Specialization</h3>
+                        <p>University of Michigan</p>
+                        <p class="credential-date">Expedición: feb. 2021</p>
+                    </div>
+                </article>
+
+                <article class="credential-card credential-card--wide">
+                    <div class="logo-tile logo-tile--centrum">
+                        <img
+                            src="media/logos/centrum.png"
+                            alt="CENTRUM PUCP"
+                            width="128"
+                            height="128"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div>
+                        <h3>Diplomatura in SCM (CENTRUM PUCP)</h3>
+                        <p>Diplomatura de Estudio en Supply Chain Management</p>
+                        <p class="credential-date">abr. 2023 — ene. 2024</p>
+                    </div>
+                </article>
+
+                <article class="credential-card credential-card--wide">
+                    <div class="logo-tile logo-tile--ulima">
+                        <img
+                            src="media/logos/ulima.png"
+                            alt="Universidad de Lima"
+                            width="128"
+                            height="128"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div>
+                        <h3>Bachiller (Universidad de Lima)</h3>
+                        <p>Bachiller, Ingeniería Industrial</p>
+                        <p class="credential-date">2013 — 2019</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
 </body>
-
 </html>
