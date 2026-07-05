@@ -48,8 +48,41 @@ img {
     padding: clamp(5rem, 9vw, 9rem) clamp(1.25rem, 5vw, 5rem);
 }
 
+.profile-intro {
+    width: min(100%, var(--max-width));
+    margin-inline: auto;
+    padding:
+        clamp(6rem, 12vw, 11rem)
+        clamp(1.25rem, 5vw, 5rem)
+        clamp(4rem, 9vw, 8rem);
+    text-align: center;
+}
+
+.profile-intro h1 {
+    max-width: none;
+    margin: 0 auto;
+    font-size: clamp(
+        1.25rem,
+        calc(8vw - 5px),
+        calc(7.25rem - 5px)
+    );
+    font-weight: 560;
+    letter-spacing: -0.065em;
+    line-height: 0.92;
+    white-space: nowrap;
+}
+
+.profile-intro .eyebrow {
+    margin: clamp(1.7rem, 3vw, 2.5rem) 0 0;
+}
+
+.projects-section,
 .section + .section {
     border-top: 1px solid rgba(165, 184, 216, 0.13);
+}
+
+.projects-section {
+    padding-top: clamp(4rem, 7vw, 7rem);
 }
 
 .section-heading {
@@ -71,18 +104,16 @@ img {
     text-transform: uppercase;
 }
 
-h1,
 .section-heading h2 {
     margin: 0;
-    font-size: clamp(3.2rem, 8vw, 7.25rem);
+    font-size: clamp(2.6rem, 5.1vw, 5.2rem);
     font-weight: 560;
     letter-spacing: -0.065em;
-    line-height: 0.92;
+    line-height: 1;
 }
 
-.section-heading--centered h2 {
-    font-size: clamp(2.6rem, 5.1vw, 5.2rem);
-    line-height: 1;
+.section-heading--centered .section-intro {
+    margin-inline: auto;
 }
 
 .section-intro {
@@ -123,13 +154,14 @@ h1,
 }
 
 .project-card--featured {
-    grid-column: 1 / -1;
+    grid-column: auto;
 }
 
 .project-media {
     position: relative;
     display: grid;
-    min-height: clamp(17rem, 31vw, 28rem);
+    height: clamp(25rem, 41.25vw, 37.5rem);
+    min-height: clamp(25rem, 41.25vw, 37.5rem);
     place-items: center;
     overflow: hidden;
     border-bottom: 1px solid var(--line);
@@ -154,7 +186,6 @@ h1,
 }
 
 .project-media--landscape {
-    min-height: clamp(17rem, 26vw, 24rem);
     padding: clamp(1rem, 2vw, 1.75rem);
 }
 
@@ -165,9 +196,11 @@ h1,
 }
 
 .project-media--duo {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
     gap: 1px;
-    min-height: 0;
+    height: clamp(25rem, 41.25vw, 37.5rem);
+    min-height: clamp(25rem, 41.25vw, 37.5rem);
     background: var(--line);
 }
 
@@ -175,15 +208,18 @@ h1,
     position: relative;
     display: grid;
     min-width: 0;
-    min-height: clamp(16rem, 27vw, 26rem);
+    min-height: 0;
+    height: 100%;
     margin: 0;
-    padding: clamp(1rem, 2.2vw, 2rem);
+    padding: clamp(0.75rem, 1.4vw, 1.25rem);
     place-items: center;
     background: #080d17;
 }
 
 .project-media--duo img {
     width: 100%;
+    height: 100%;
+    object-fit: contain;
     border-radius: 10px;
     box-shadow: 0 16px 42px rgba(0, 0, 0, 0.24);
 }
@@ -343,12 +379,16 @@ h1,
     background: #101c66;
 }
 
+.logo-tile--ibm {
+    background: #ffffff;
+}
+
 .logo-tile--mit {
-    background: linear-gradient(145deg, #aa2630, #67121a);
+    background: #6b1218;
 }
 
 .logo-tile--datacamp {
-    background: linear-gradient(145deg, #66df82, #25b966);
+    background: #03ee62;
 }
 
 .logo-tile--michigan {
@@ -356,8 +396,8 @@ h1,
 }
 
 .logo-tile--centrum {
-    border-radius: 50%;
-    background: #0d2c68;
+    border-radius: 15px;
+    background: #05204f;
 }
 
 .logo-tile--ulima {
@@ -371,6 +411,21 @@ h1,
     font-weight: 580;
     letter-spacing: -0.018em;
     line-height: 1.28;
+}
+
+.credential-card h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.credential-card h3 a:hover {
+    color: var(--accent);
+}
+
+.credential-card h3 a:focus-visible {
+    border-radius: 3px;
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
 }
 
 .credential-card p {
@@ -410,9 +465,14 @@ h1,
         grid-column: auto;
     }
 
-    .project-media,
-    .project-media--landscape {
-        min-height: 15rem;
+    .project-media--duo {
+        height: 22.5rem;
+        min-height: 22.5rem;
+    }
+
+    .project-media:not(.project-media--duo) {
+        height: 22.5rem;
+        min-height: 22.5rem;
     }
 
     .project-media--portrait > img {
@@ -420,7 +480,7 @@ h1,
     }
 
     .project-media--duo figure {
-        min-height: 14.5rem;
+        min-height: 0;
     }
 
     .credential-card {
@@ -433,7 +493,7 @@ h1,
         margin-bottom: 2.5rem;
     }
 
-    h1,
+    .profile-intro h1,
     .section-heading h2 {
         letter-spacing: -0.05em;
     }
@@ -471,7 +531,7 @@ h1,
     }
 
     .logo-tile--centrum {
-        border-radius: 50%;
+        border-radius: 13px;
     }
 }
 
